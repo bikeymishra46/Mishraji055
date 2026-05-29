@@ -7,9 +7,9 @@ import os
   
 
 # insert your Telegram bot token here
-bot = telebot.TeleBot('6591983307:AAFlhiNNI5qUN7eFM5RW9APLjmRlSBe3RoA')
+bot = telebot.TeleBot('7622455618:AAFp_Lx5-h-y4JbxAo6g68F0YKXwCK1v6bE')
 # Admin user IDs
-admin_id = ["6342940211","6187892089","5840697769"]
+admin_id = ["1263413072"]
 
 # File to store allowed user IDs
 USER_FILE = "users.txt"
